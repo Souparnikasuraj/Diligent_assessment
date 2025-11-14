@@ -1,0 +1,86 @@
+customer_id,first_name,last_name,email,city
+1,Mia,Roberts,mia.roberts1@example.com,Nashville
+2,Daniel,Nguyen,daniel.nguyen2@example.com,Minneapolis
+3,Harper,Thomas,harper.thomas3@example.com,Phoenix
+4,Carter,Grant,carter.grant4@example.com,Phoenix
+5,Noah,Foster,noah.foster5@example.com,Orlando
+6,Abigail,Clark,abigail.clark6@example.com,Seattle
+7,Mateo,Ingram,mateo.ingram7@example.com,Phoenix
+8,Lucas,Yates,lucas.yates8@example.com,Tampa
+9,Chloe,Vega,chloe.vega9@example.com,Orlando
+10,Chloe,Anderson,chloe.anderson10@example.com,Denver
+11,Ava,Usher,ava.usher11@example.com,Boston
+12,Aiden,Clark,aiden.clark12@example.com,Dallas
+13,Layla,Keller,layla.keller13@example.com,Boston
+14,Aurora,Ingram,aurora.ingram14@example.com,Austin
+15,Sebastian,Xu,sebastian.xu15@example.com,Austin
+16,Aria,Nguyen,aria.nguyen16@example.com,San Diego
+17,Caleb,Garcia,caleb.garcia17@example.com,Dallas
+18,Paisley,Keller,paisley.keller18@example.com,Orlando
+19,Zoey,Yates,zoey.yates19@example.com,Boston
+20,Logan,Kim,logan.kim20@example.com,Portland
+21,Hazel,Bennett,hazel.bennett21@example.com,Portland
+22,Stella,Vasquez,stella.vasquez22@example.com,Orlando
+23,Caleb,Yates,caleb.yates23@example.com,San Diego
+24,Abigail,Kim,abigail.kim24@example.com,Denver
+25,Levi,Clark,levi.clark25@example.com,Kansas City
+26,Elijah,Miller,elijah.miller26@example.com,Tampa
+27,Aria,Turner,aria.turner27@example.com,San Diego
+28,Elijah,Bennett,elijah.bennett28@example.com,Atlanta
+29,Penelope,Vasquez,penelope.vasquez29@example.com,Phoenix
+30,Ava,Roberts,ava.roberts30@example.com,Dallas
+31,Victoria,Howard,victoria.howard31@example.com,San Jose
+32,Hannah,Jacobs,hannah.jacobs32@example.com,Minneapolis
+33,Liam,Harris,liam.harris33@example.com,Phoenix
+34,Charlotte,Moore,charlotte.moore34@example.com,Phoenix
+35,Emma,Garcia,emma.garcia35@example.com,Raleigh
+36,Aurora,Walker,aurora.walker36@example.com,Minneapolis
+37,Aurora,Nash,aurora.nash37@example.com,Cleveland
+38,Isabella,Young,isabella.young38@example.com,Charlotte
+39,Amelia,Quinn,amelia.quinn39@example.com,Austin
+40,Naomi,Coleman,naomi.coleman40@example.com,Seattle
+41,Luna,Jacobs,luna.jacobs41@example.com,Atlanta
+42,Sofia,Coleman,sofia.coleman42@example.com,Chicago
+43,Caleb,Vasquez,caleb.vasquez43@example.com,Raleigh
+44,Scarlett,Sims,scarlett.sims44@example.com,Denver
+45,Miles,Turner,miles.turner45@example.com,Cleveland
+46,Sebastian,Sims,sebastian.sims46@example.com,Orlando
+47,Scarlett,Zimmerman,scarlett.zimmerman47@example.com,Nashville
+48,Chloe,Ingram,chloe.ingram48@example.com,Atlanta
+49,Hazel,Sims,hazel.sims49@example.com,San Jose
+50,Hannah,Yates,hannah.yates50@example.com,Portland
+51,Zoey,Lam,zoey.lam51@example.com,Nashville
+52,Penelope,Keller,penelope.keller52@example.com,Seattle
+53,Sebastian,Sanders,sebastian.sanders53@example.com,Atlanta
+54,Aurora,Moore,aurora.moore54@example.com,Raleigh
+55,Victoria,Upton,victoria.upton55@example.com,Tampa
+56,Wyatt,Davis,wyatt.davis56@example.com,Atlanta
+57,Carter,Fisher,carter.fisher57@example.com,Portland
+58,Caleb,Foster,caleb.foster58@example.com,Nashville
+59,Carter,Sims,carter.sims59@example.com,Raleigh
+60,Mateo,Foster,mateo.foster60@example.com,San Diego
+61,Hannah,Turner,hannah.turner61@example.com,San Diego
+62,Amelia,Johnson,amelia.johnson62@example.com,Seattle
+63,Emma,Perez,emma.perez63@example.com,Kansas City
+64,Zoey,Edwards,zoey.edwards64@example.com,Tampa
+65,Hazel,Patel,hazel.patel65@example.com,Charlotte
+66,Amelia,Vega,amelia.vega66@example.com,San Jose
+67,Nora,Zimmerman,nora.zimmerman67@example.com,San Diego
+68,Mia,Reed,mia.reed68@example.com,Seattle
+69,Lincoln,Garcia,lincoln.garcia69@example.com,Orlando
+70,Elijah,Lopez,elijah.lopez70@example.com,Cleveland
+71,Ella,Diaz,ella.diaz71@example.com,Detroit
+72,Logan,Harris,logan.harris72@example.com,Tampa
+73,Ethan,Ellis,ethan.ellis73@example.com,Cleveland
+74,Chloe,Nash,chloe.nash74@example.com,Minneapolis
+75,Lincoln,Davis,lincoln.davis75@example.com,Raleigh
+76,Miles,Howard,miles.howard76@example.com,Orlando
+77,Chloe,Davis,chloe.davis77@example.com,Portland
+78,Stella,Fisher,stella.fisher78@example.com,Tampa
+79,Evelyn,Zuniga,evelyn.zuniga79@example.com,San Diego
+80,Santiago,Roberts,santiago.roberts80@example.com,Cleveland
+81,Nora,Patel,nora.patel81@example.com,San Diego
+82,Abigail,Davis,abigail.davis82@example.com,Chicago
+83,Naomi,Sanders,naomi.sanders83@example.com,San Diego
+84,Abigail,Vasquez,abigail.vasquez84@example.com,Minneapolis
+85,Aiden,Foster,aiden.foster85@example.com,Boston
